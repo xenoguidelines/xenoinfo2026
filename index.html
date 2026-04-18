@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>xeno info</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* NAV */
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:15px 40px;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(12px);
+border-bottom:1px solid #222;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+header h1{
+font-size:18px;
+letter-spacing:3px;
+}
+
+nav a{
+color:#aaa;
+margin-left:18px;
+text-decoration:none;
+font-size:14px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#fff;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:radial-gradient(circle at top,#1a1a1a,#000);
+padding:20px;
+}
+
+.hero h2{
+font-size:55px;
+letter-spacing:4px;
+animation:fadeIn 2s ease;
+}
+
+.hero p{
+margin-top:15px;
+color:#aaa;
+max-width:600px;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+/* SECTIONS */
+section{
+padding:90px 20px;
+max-width:900px;
+margin:auto;
+}
+
+h2{
+margin-bottom:15px;
+letter-spacing:2px;
+}
+
+.card{
+background:#111;
+border:1px solid #222;
+padding:25px;
+border-radius:12px;
+margin-top:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.02);
+border-color:#444;
+}
+
+p{
+color:#bbb;
+line-height:1.6;
+}
+
+/* FORM */
+input, textarea{
+width:100%;
+padding:12px;
+margin-top:10px;
+background:#000;
+border:1px solid #333;
+color:#fff;
+border-radius:8px;
+outline:none;
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+.btn{
+display:inline-block;
+margin-top:15px;
+padding:10px 18px;
+background:#fff;
+color:#000;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+transition:0.3s;
+cursor:pointer;
+border:none;
+}
+
+.btn:hover{
+background:#ccc;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:40px;
+color:#555;
+border-top:1px solid #222;
+margin-top:50px;
+}
+
+/* spacer */
+.spacer{height:70px;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>XENO INFO</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#info">Info</a>
+<a href="#support">Support</a>
+<a href="#discord">Discord</a>
+<a href="#volt">Volt</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <img src="">
+<h2>XENO INFO</h2>
+<p>The best keyless executer</p>
+</div>
+
+<div class="spacer"></div>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Xeno</h2>
+<div class="card">
+<p>
+The Xeno Executer for Roblox has officially been patched and is now fully detected by Roblox’s anti-cheat systems.<br><br>
+
+This means that using it is no longer safe in any way. If you attempt to run or inject scripts using Xeno, you are putting your account at serious risk.<br><br>
+
+What this means for you:<br>
+- Your account can be flagged instantly<br>
+- You may receive a temporary ban or permanent termination<br>
+- Progress, items, Robux, and everything on your account could be lost forever<br><br>
+
+Stay safe and protect your account.<br><br>
+
+— xeno team
+</p>
+</div>
+</section>
+
+<!-- INFO -->
+<section id="info">
+<h2>Info</h2>
+<div class="card">
+<p>
+Xeno is a futuristic information hub inspired by modern system interfaces.<br><br>
+
+It provides updates, system notices, and community announcements in a clean, minimal design focused on clarity and performance.
+</p>
+</div>
+</section>
+
+<!-- SUPPORT -->
+<section id="support">
+<h2>Support</h2>
+
+<div class="card">
+<p>Send a message to the team below:</p>
+
+<form action="https://formspree.io/f/mlganrdz" method="POST">
+
+<input type="email" name="email" placeholder="Your email" required>
+
+<textarea name="message" placeholder="Write your message..." required></textarea>
+
+<button class="btn" type="submit">Send Message</button>
+
+</form>
+
+</div>
+</section>
+
+<!-- DISCORD -->
+<section id="discord">
+<h2>Discord</h2>
+<div class="card">
+<p>Join our community for updates and discussions.</p>
+<a class="btn" href="https://discord.gg/xe-no" target="_blank">Join Discord</a>
+</div>
+</section>
+
+<!-- VOLT -->
+<section id="volt">
+<h2>Volt (Upcoming)</h2>
+<div class="card">
+<p>
+Volt is an upcoming next-generation project from the Xeno team.<br><br>
+
+It focuses on modern UI, performance improvements, and a cleaner system experience.Safe injectors, stable scripts<br><br>
+
+More details coming soon.
+</p>
+</div>
+</section>
+
+<footer>
+xeno info • futuristic interface system
+</footer>
+
+</body>
+</html>
